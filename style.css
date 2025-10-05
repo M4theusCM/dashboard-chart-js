@@ -1,0 +1,78 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: whitesmoke;
+}
+.container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.header{
+    width: 100%;
+    height: 25%;
+    background-color: rgb(160, 9, 240);
+}
+.cards-kpi{
+    width: 100%;
+    height: auto;
+    margin-top: -50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.kpi{
+    width: 300px;
+    height: 150px;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 2px 2px 5px 2px rgba(0, 0, 0, 0.189);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+span{
+    font-family: sans-serif;
+}
+.kpi .titulo{
+    font-size: 25px;
+    font-weight: bold;
+}
+.kpi .dados{
+    font-size: 40px;
+    font-weight: bold;
+}
+.kpi .sub{
+    font-size: 16px;
+    font-weight: bold;
+    color:rgba(0, 0, 0, 0.585);  
+}
+.vermelho{
+    color:rgba(238, 43, 75, 0.585);  
+}
+.azul{
+    color:rgba(43, 102, 238, 0.585);  
+}
+.roxo{
+    color:rgba(163, 43, 238, 0.585);  
+}
+.card-graficos{
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grafico{
+    /* display:; */
+    color:rgba(255, 78, 78, 0.603);
+    width: 45% 
+}

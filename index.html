@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+
+        </div>
+        <div class="cards-kpi">
+            <div class="kpi">
+                <span class="titulo vermelho">Maior temperatura</span>
+                <span class="dados vermelho">30</span>
+                <span class="sub">Ultimas 6 horas</span>
+            </div>
+            <div class="kpi">
+                <span class="titulo azul">Maior Umidade</span>
+                <span class="dados azul">85</span>
+                <span class="sub">Ultimas 6 horas</span>
+            </div>
+            <div class="kpi">
+                <span class="titulo roxo">Maior temperatura</span>
+                <span class="dados roxo">30</span>
+                <span class="sub">Ultimas 6 meses</span>
+            </div>
+            <div class="kpi">
+                <span class="titulo roxo">Maior Umidade</span>
+                <span class="dados roxo">93</span>
+                <span class="sub">Ultimos 6 meses</span>
+            </div>
+        </div>
+        <div class="card-graficos">
+            <div class="grafico">
+                <canvas id="grafico_linha"></canvas>
+            </div>
+            <div class="grafico">
+                <canvas id="myChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const gfc_1 = document.getElementById('grafico_linha');
+
+        new Chart(gfc_1, {
+            type: 'line',
+            data: {
+                labels: ['12:00', '13:00', '14:00', '15:00', '16:00', '17:00'],
+                datasets: [
+                    {
+                        label: 'Umidade',
+                        data: [80, 82, 80, 85, 80, 83],
+                        borderWidth: 1
+                    },
+                    {
+                        label: 'Temperatura',
+                        data: [30, 29, 28, 25, 22, 23],
+                        borderWidth: 1
+                    }
+
+                ]
+            },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+    </script>
+    <script>
+        const gfc_2 = document.getElementById('myChart');
+
+        new Chart(gfc_2, {
+            type: 'bar',
+            data: {
+                labels: ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho'],
+                datasets: [
+                    {
+                        label: 'Umidade',
+                        data: [90, 89, 93, 87, 88, 82],
+
+                        borderWidth: 1
+                    },
+                    {
+                        label: 'Temperatura',
+                        data: [22, 24, 27, 23, 20, 18],
+                        borderWidth: 1,
+                    }
+
+                ]
+            },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
